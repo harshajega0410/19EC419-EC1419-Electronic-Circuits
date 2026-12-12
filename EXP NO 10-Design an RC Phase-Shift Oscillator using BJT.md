@@ -7,11 +7,17 @@
 <img width="716" height="620" alt="image" src="https://github.com/user-attachments/assets/5516ee22-0e46-4a33-8922-a74538cc7b72" />
 <img width="540" height="138" alt="image" src="https://github.com/user-attachments/assets/37828781-c043-496d-9cbf-caafe7d24c44" />
 
+## circuit
+<img width="946" height="638" alt="image" src="https://github.com/user-attachments/assets/de130a92-4f0e-42c1-a17e-9032e940c018" />
 
 ## tabulation
+<img width="417" height="111" alt="image" src="https://github.com/user-attachments/assets/c9c0cf38-40d2-4287-a6df-0030c54ebbf3" />
 
 ## output graph sheet
+<img width="248" height="732" alt="image" src="https://github.com/user-attachments/assets/6fb1445d-90f2-45c5-a360-b796014af75d" />
 
 ## calculation
+<img width="420" height="558" alt="image" src="https://github.com/user-attachments/assets/2ea7fceb-fa2d-43b2-b99b-c06581f24aab" />
 
 ## result
+<img width="1382" height="625" alt="image" src="https://github.com/user-attachments/assets/3d3731f4-b659-4f55-aae0-1fb71260309b" />
